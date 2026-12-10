@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="LUMIÈRE Interior Design Studio — timeless, elegant and functional interiors."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>My Collection | LUMIÈRE</title>
+</head>
+
+<body data-page="collection">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container nav-wrap">
+
+            <a class="logo" href="index.html">
+                LUMIÈRE
+                <span>INTERIOR DESIGN STUDIO</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                data-menu-toggle
+            >
+                ☰
+            </button>
+
+            <nav class="main-nav" data-main-nav>
+
+                <a href="index.html" data-nav="home">
+                    Home
+                </a>
+
+                <a href="projects.html" data-nav="projects">
+                    Projects
+                </a>
+
+                <a href="services.html" data-nav="services">
+                    Services
+                </a>
+
+                <a href="inspiration.html" data-nav="inspiration">
+                    Inspiration
+                </a>
+
+                <a href="my-collection.html" data-nav="collection">
+                    My Collection
+                    <span class="nav-count" data-collection-count>0</span>
+                </a>
+
+                <a href="budget.html" data-nav="budget">
+                    Budget
+                </a>
+
+                <a href="contact.html" data-nav="contact">
+                    Contact
+                </a>
+
+                <button
+                    class="theme-toggle"
+                    type="button"
+                    data-theme-toggle
+                    aria-label="Toggle dark mode"
+                >
+                    ☾
+                </button>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Hero Section -->
+        <section class="page-hero collection-page-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    YOUR PERSONAL SPACE
+                </p>
+
+                <h1>My Collection</h1>
+
+                <p>
+                    Keep your favorite designs and compare the details in one place.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Collection Section -->
+        <section class="section container">
+
+            <!-- Collection Tabs -->
+            <div
+                class="collection-tabs"
+                role="tablist"
+            >
+
+                <button
+                    class="tab-button active"
+                    type="button"
+                    data-collection-tab="favorites"
+                    role="tab"
+                    aria-selected="true"
+                >
+                    Favorites
+                    <span data-favorites-count>0</span>
+                </button>
+
+                <button
+                    class="tab-button"
+                    type="button"
+                    data-collection-tab="compare"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    Compare
+                    <span data-compare-count>0</span>
+                </button>
+
+            </div>
+
+            <!-- Favorites Panel -->
+            <div data-collection-panel="favorites">
+
+                <div
+                    class="design-grid"
+                    data-favorites-grid
+                ></div>
+
+                <div
+                    class="empty-state"
+                    data-favorites-empty
+                >
+
+                    <h3>No favorites yet</h3>
+
+                    <p>
+                        Save designs from the Projects page and they will appear here.
+                    </p>
+
+                    <a
+                        class="btn btn-dark"
+                        href="projects.html"
+                    >
+                        Explore Projects
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Compare Panel -->
+            <div
+                data-collection-panel="compare"
+                hidden
+            >
+
+                <div class="compare-note">
+                    Choose up to three designs from Projects to compare them here.
+                </div>
+
+                <div
+                    class="compare-table-wrap"
+                    data-compare-content
+                ></div>
+
+                <div
+                    class="empty-state"
+                    data-compare-empty
+                >
+
+                    <h3>Nothing to compare yet</h3>
+
+                    <p>
+                        Add designs to Compare from the Projects page.
+                    </p>
+
+                    <a
+                        class="btn btn-dark"
+                        href="projects.html"
+                    >
+                        Explore Projects
+                    </a>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo" href="index.html">
+                LUMIÈRE
+                <span>INTERIOR DESIGN STUDIO</span>
+            </a>
+
+            <p>
+                Timeless spaces. Thoughtful details.
+            </p>
+
+            <small>
+                © 2026 LUMIÈRE Interior Design Studio. All rights reserved.
+            </small>
+
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div
+        class="toast"
+        role="status"
+        aria-live="polite"
+        data-toast
+    ></div>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>

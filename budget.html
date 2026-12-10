@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta
+        name="description"
+        content="LUMIÈRE Interior Design Studio — timeless, elegant and functional interiors."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Budget Calculator | LUMIÈRE</title>
+</head>
+
+<body data-page="budget">
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container nav-wrap">
+
+            <a class="logo" href="index.html">
+                LUMIÈRE
+                <span>INTERIOR DESIGN STUDIO</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                data-menu-toggle
+            >
+                ☰
+            </button>
+
+            <nav class="main-nav" data-main-nav>
+
+                <a href="index.html" data-nav="home">
+                    Home
+                </a>
+
+                <a href="projects.html" data-nav="projects">
+                    Projects
+                </a>
+
+                <a href="services.html" data-nav="services">
+                    Services
+                </a>
+
+                <a href="inspiration.html" data-nav="inspiration">
+                    Inspiration
+                </a>
+
+                <a href="my-collection.html" data-nav="collection">
+                    My Collection
+                    <span class="nav-count" data-collection-count>0</span>
+                </a>
+
+                <a href="budget.html" data-nav="budget">
+                    Budget
+                </a>
+
+                <a href="contact.html" data-nav="contact">
+                    Contact
+                </a>
+
+                <button
+                    class="theme-toggle"
+                    type="button"
+                    data-theme-toggle
+                    aria-label="Toggle dark mode"
+                >
+                    ☾
+                </button>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Hero Section -->
+        <section class="page-hero budget-page-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    PLAN YOUR SPACE
+                </p>
+
+                <h1>Budget Calculator</h1>
+
+                <p>
+                    A simple starting estimate to help you plan your interior project.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Budget Calculator Section -->
+        <section class="section container budget-layout">
+
+            <!-- Budget Form -->
+            <form
+                class="budget-form"
+                data-budget-form
+            >
+
+                <p class="eyebrow">
+                    YOUR PROJECT DETAILS
+                </p>
+
+                <h2>Build Your Estimate</h2>
+
+                <label>
+                    Design Package
+
+                    <select name="package" required>
+
+                        <option value="200">
+                            Basic Space Planning — $200
+                        </option>
+
+                        <option value="500">
+                            Premium Full Interior Design — $500
+                        </option>
+
+                        <option value="100">
+                            Color Consultation — $100
+                        </option>
+
+                        <option value="300">
+                            Furniture Selection — $300
+                        </option>
+
+                    </select>
+                </label>
+
+                <label>
+                    Number of rooms
+
+                    <input
+                        type="number"
+                        name="rooms"
+                        min="1"
+                        max="20"
+                        value="1"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Project size
+
+                    <select name="size">
+
+                        <option value="1">
+                            Small
+                        </option>
+
+                        <option value="1.5">
+                            Medium
+                        </option>
+
+                        <option value="2">
+                            Large
+                        </option>
+
+                    </select>
+                </label>
+
+                <button
+                    class="btn btn-dark"
+                    type="submit"
+                >
+                    Calculate Estimate
+                </button>
+
+            </form>
+
+            <!-- Estimate Result -->
+            <div
+                class="estimate-card"
+                aria-live="polite"
+            >
+
+                <p class="eyebrow">
+                    YOUR ESTIMATE
+                </p>
+
+                <h2 data-estimate-total>
+                    $200
+                </h2>
+
+                <p data-estimate-description>
+                    Select your project details and calculate an estimate.
+                </p>
+
+                <p class="fine-print">
+                    This is an illustrative planning estimate based on
+                    the starting package prices in the original project.
+                    It is not a quotation or final offer.
+                </p>
+
+                <a
+                    class="btn btn-outline-dark"
+                    href="contact.html"
+                >
+                    Discuss Your Project
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="logo" href="index.html">
+                LUMIÈRE
+                <span>INTERIOR DESIGN STUDIO</span>
+            </a>
+
+            <p>
+                Timeless spaces. Thoughtful details.
+            </p>
+
+            <small>
+                © 2026 LUMIÈRE Interior Design Studio. All rights reserved.
+            </small>
+
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div
+        class="toast"
+        role="status"
+        aria-live="polite"
+        data-toast
+    ></div>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
